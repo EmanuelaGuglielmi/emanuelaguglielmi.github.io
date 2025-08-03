@@ -273,11 +273,12 @@
 
 // CUSTOM CODE
 function downloadCv(){
-  let pdfPath = 'assets/PDF/EmanuelaGuglielmiCV.pdf';
+  let pdfPath = 'assets/PDF/guglielmi_cv.pdf';
   let link = document.createElement("a");
   link.href = pdfPath;
-  link.download = "EmanuelaGuglielmiCV.pdf";
+  link.download = "guglielmi_cv.pdf";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
 }
+
