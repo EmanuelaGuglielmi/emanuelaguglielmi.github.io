@@ -1268,3 +1268,448 @@ campari #0678e3*/
 }
 
 
+
+/*--------------------------------------------------------------
+# Alternating section bands
+--------------------------------------------------------------*/
+.section-bg {
+  background: #f7f8f9;
+}
+
+/*--------------------------------------------------------------
+# Awards
+--------------------------------------------------------------*/
+.awards .award-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 18px;
+}
+
+.awards .award-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid #f0f1f3;
+  border-radius: 12px;
+  padding: 22px;
+  box-shadow: 0 1px 2px rgba(69, 80, 91, 0.04), 0 8px 24px rgba(69, 80, 91, 0.06);
+  transition: all 0.3s ease-in-out;
+}
+
+.awards .award-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 2px 4px rgba(69, 80, 91, 0.05), 0 14px 34px rgba(69, 80, 91, 0.1);
+}
+
+.awards .award-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.awards .award-icon {
+  font-size: 26px;
+  line-height: 1;
+  color: #ab1c28;
+}
+
+.awards .award-year {
+  background: #f7f8f9;
+  color: #ab1c28;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 3px 12px;
+  border-radius: 50px;
+}
+
+.awards .award-card h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #45505b;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.awards .award-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #728394;
+  margin-bottom: 0;
+}
+
+/*--------------------------------------------------------------
+# Teaching
+--------------------------------------------------------------*/
+.teaching .teaching-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.teaching .course-card {
+  background: #fff;
+  border: 1px solid #f0f1f3;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 1px 2px rgba(69, 80, 91, 0.04), 0 8px 24px rgba(69, 80, 91, 0.06);
+  transition: all 0.3s ease-in-out;
+}
+
+.teaching .course-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 2px 4px rgba(69, 80, 91, 0.05), 0 14px 34px rgba(69, 80, 91, 0.1);
+}
+
+.teaching .course-level {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: #ab1c28;
+  background: #f7f8f9;
+  padding: 3px 11px;
+  border-radius: 50px;
+  margin-bottom: 12px;
+}
+
+.teaching .course-card h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #45505b;
+  line-height: 1.45;
+  margin: 0;
+}
+
+/*--------------------------------------------------------------
+# Service
+--------------------------------------------------------------*/
+.service .service-block {
+  margin-bottom: 38px;
+}
+
+.service .service-block:last-child {
+  margin-bottom: 0;
+}
+
+.service .service-title {
+  font-size: 22px;
+  font-weight: 700;
+  font-family: "Poppins", sans-serif;
+  color: #45505b;
+  margin-bottom: 22px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f2f3f5;
+}
+
+.service .service-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding-bottom: 16px;
+}
+
+.service .service-row:last-child {
+  padding-bottom: 0;
+}
+
+.service .service-year {
+  flex: 0 0 auto;
+  min-width: 64px;
+  height: 30px;
+  margin-top: 2px;
+  padding: 0 12px;
+  background: #f7f8f9;
+  color: #ab1c28;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service .service-badges {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.service .svc-badge {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 7px;
+  background: #fff;
+  border: 1px solid #e7e9ec;
+  border-radius: 50px;
+  padding: 7px 16px;
+  cursor: default;
+  transition: all 0.2s ease-in-out;
+}
+
+.service .svc-badge:hover {
+  border-color: #ab1c28;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(69, 80, 91, 0.1);
+}
+
+.service .svc-badge b {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  color: #ab1c28;
+}
+
+.service .svc-track {
+  font-size: 13px;
+  color: #728394;
+}
+
+@media (max-width: 575px) {
+  .service .service-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Aesthetic refinements
+--------------------------------------------------------------*/
+section {
+  padding: 78px 0;
+  scroll-margin-top: 20px;
+}
+
+p {
+  line-height: 1.75;
+}
+
+.section-title {
+  padding-bottom: 36px;
+}
+
+.section-title h2 {
+  font-size: 30px;
+  letter-spacing: 1.5px;
+}
+
+.section-title p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: #728394;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #ab1c28;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* About */
+.about .row img {
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(69, 80, 91, 0.06), 0 12px 32px rgba(69, 80, 91, 0.12);
+}
+
+.about .content > p {
+  max-width: 72ch;
+}
+
+/* Titles of resume and publication entries: readable case, not shouted */
+.resume .resume-item h4 {
+  text-transform: none;
+  font-size: 17px;
+  line-height: 1.45;
+  letter-spacing: 0.1px;
+}
+
+.resume .resume-item h5 {
+  border-radius: 50px;
+  padding: 5px 16px;
+  font-size: 14px;
+  color: #45505b;
+}
+
+.resume .resume-item h5 a {
+  margin-left: 8px;
+  font-size: 17px;
+  vertical-align: -2px;
+  opacity: 0.8;
+  transition: opacity 0.2s ease-in-out;
+}
+
+.resume .resume-item h5 a:hover {
+  opacity: 1;
+}
+
+/* Publications read as a list, not as a timeline */
+#publications .resume-item {
+  border-left: 0;
+  padding: 20px 0;
+  margin-top: 0;
+  border-bottom: 1px solid #f0f1f3;
+  transition: background-color 0.25s ease-in-out;
+}
+
+#publications .resume-item::before {
+  display: none;
+}
+
+#publications .resume-item:last-child {
+  border-bottom: 0;
+}
+
+#publications .resume-item:hover h4 {
+  color: #8b1e2b;
+}
+
+#publications .resume-item p {
+  margin-bottom: 10px;
+}
+
+/* One card language across the page */
+.icon-box {
+  border: 1px solid #f0f1f3;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(69, 80, 91, 0.04), 0 8px 24px rgba(69, 80, 91, 0.06);
+}
+
+.icon-box:hover {
+  box-shadow: 0 2px 4px rgba(69, 80, 91, 0.05), 0 14px 34px rgba(69, 80, 91, 0.1);
+}
+
+/* Research interests: equal-height cards, consistent type */
+.interests .icon-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 28px 25px;
+}
+
+.interests .icon-box h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #45505b;
+  margin-bottom: 12px;
+}
+
+.interests .icon-box p {
+  font-size: 15px;
+  color: #728394;
+  margin-bottom: 0;
+}
+
+
+/*--------------------------------------------------------------
+# Contact
+--------------------------------------------------------------*/
+.contact .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 18px;
+}
+
+.contact .contact-card {
+  background: #fff;
+  border: 1px solid #f0f1f3;
+  border-radius: 12px;
+  padding: 26px 24px;
+  box-shadow: 0 1px 2px rgba(69, 80, 91, 0.04), 0 8px 24px rgba(69, 80, 91, 0.06);
+  transition: all 0.3s ease-in-out;
+}
+
+.contact .contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 2px 4px rgba(69, 80, 91, 0.05), 0 14px 34px rgba(69, 80, 91, 0.1);
+}
+
+.contact .contact-icon {
+  font-size: 26px;
+  line-height: 1;
+  color: #ab1c28;
+  margin-bottom: 14px;
+}
+
+.contact .contact-card h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #45505b;
+  margin-bottom: 10px;
+}
+
+.contact .contact-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #728394;
+  margin-bottom: 0;
+}
+
+.contact .contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/*--------------------------------------------------------------
+# Social links and publication links
+--------------------------------------------------------------*/
+#hero .social-links a,
+#footer .social-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+#hero .social-links a svg {
+  width: 22px;
+  height: 22px;
+}
+
+#footer .social-links a svg {
+  width: 17px;
+  height: 17px;
+}
+
+/* Icons of the research interest cards follow the palette */
+.icon-box .icon {
+  color: #ab1c28;
+}
+
+/* Paper links read as labelled chips instead of bare glyphs */
+.resume .resume-item h5 a.pub-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 10px;
+  padding: 2px 10px;
+  border-radius: 50px;
+  background: #fff;
+  border: 1px solid #e7e9ec;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  vertical-align: 1px;
+  opacity: 1;
+}
+
+.resume .resume-item h5 a.pub-link i {
+  font-size: 14px;
+}
+
+.resume .resume-item h5 a.pub-link:hover {
+  border-color: #ab1c28;
+  background: #ab1c28;
+  color: #fff;
+}
